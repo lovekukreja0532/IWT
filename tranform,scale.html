@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .con{
+        width: 230px;
+        height:200px;
+        flex-wrap: wrap;
+        display: flex;
+        background-color: aquamarine;
+        padding: 20px;
+        gap:10px;
+        border:2px solid black;
+    }
+    .box1{
+        background-color: chartreuse;
+        width: 60px;
+        height:50px;
+        justify-content:center;
+        border: 2px solid black;
+        transition: transform 1s;
+    }
+    .rot1:hover{
+        transform: rotate(25deg);
+    }
+    .rot2:hover{
+        transform: rotate(-25deg);
+    }
+    .rot3:hover{
+        transform: rotate(-25deg);
+    }
+    .sca1:hover{
+        transform: scale(2);
+    }
+    .sca2:hover{
+        transform: scale(0.5);
+    }
+    .sca3:hover{
+        transform: scale(1,2);
+    }
+    .ske1:hover{
+        transform: skew(50deg);
+    }
+    .ske2:hover{
+        transform: skew(-50deg);
+    }
+    .ske3:hover{
+        transform: skew(180deg);
+    }
+
+</style>
+</head>
+<body>
+<div align="center">
+<div class="con">
+    <div class="box1 rot1">A</div>
+    <div class="box1 rot2">B</div>
+    <div class="box1 rot3">C</div>
+    <div class="box1 sca1">D</div>
+    <div class="box1 sca2">E</div>
+    <div class="box1 sca3">F</div>
+    <div class="box1 ske1">G</div>
+    <div class="box1 ske2">H</div>
+    <div class="box1 ske3">I</div>
+</div>
+</div>
+</body>
+</html>
