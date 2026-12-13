@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Animation Website</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5fa;
+            color: #222;
+            width: 100%;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #102a43;
+            color: white;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffbd59;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(120deg, #102a43, #247ba0);
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* Button Transform and Transition */
+        .btn {
+            background: #ffbd59;
+            color: #102a43;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.12);
+            background: white;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        /* Main Section */
+        .section {
+            width: 100%;
+            padding: 55px 5%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #102a43;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        /* Course Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            animation: slideUp 1.2s ease;
+        }
+
+        /* Card Transform */
+        .card:hover {
+            transform: translateY(-12px) rotate(1deg);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: #247ba0;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        /* Image Section */
+        .image-box {
+            width: 100%;
+            margin-top: 30px;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        /* Image Transform */
+        .image-box:hover img {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        /* Animation Section */
+        .animation-section {
+            background: #e4edf5;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .animation-section h2 {
+            color: #102a43;
+            margin-bottom: 30px;
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background: #247ba0;
+            border-radius: 15px;
+            margin: 20px auto;
+            animation: rotateBox 4s infinite ease-in-out;
+        }
+
+        /* Keyframe Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes rotateBox {
+            0% {
+                transform: rotate(0deg) scale(1);
+            }
+
+            50% {
+                transform: rotate(180deg) scale(1.2);
+                border-radius: 50%;
+            }
+
+            100% {
+                transform: rotate(360deg) scale(1);
+                border-radius: 15px;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .image-box img {
+                height: 220px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <h2>CHITKARA UNIVERSITY</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Welcome to Chitkara University</h1>
+
+        <p>
+            Explore Technology, Innovation and Learning.
+            Build Your Future With Us.
+        </p>
+
+        <button class="btn"
+            onclick="alert('Welcome to Chitkara University!')">
+            Explore More
+        </button>
+
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+
+        <h2>Our Popular Courses</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>B.Tech CSE</h3>
+
+                <p>
+                    Learn programming, software development
+                    and computer science technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Explore machine learning, AI and
+                    intelligent computer systems.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Data Science</h3>
+
+                <p>
+                    Learn data analysis, statistics
+                    and data visualization techniques.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="section" id="gallery">
+
+        <h2>University Gallery</h2>
+
+        <div class="image-box">
+
+            <img
+                src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
+                alt="University Campus">
+
+        </div>
+
+    </section>
+
+    <!-- Animation Section -->
+    <section class="animation-section">
+
+        <h2>CSS Keyframe Animation</h2>
+
+        <p>
+            This box demonstrates CSS rotation,
+            scaling and shape transformation.
+        </p>
+
+        <div class="animated-box"></div>
+
+        <button class="btn"
+            onclick="alert('CSS Animation Demonstration!')">
+            Click Here
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <p>
+            © 2026 Chitkara University |
+            All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
