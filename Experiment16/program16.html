@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chitkara University</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5fa;
+            color: #222;
+            width: 100%;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #102a43;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        header h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: Hover */
+        nav a:hover {
+            color: #ffbd59;
+            border-bottom: 2px solid #ffbd59;
+            padding-bottom: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(120deg, #102a43, #247ba0);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        /* Pseudo-element: Before */
+        .hero h1::before {
+            content: "★ ";
+            color: #ffbd59;
+        }
+
+        /* Pseudo-element: After */
+        .hero h1::after {
+            content: " ★";
+            color: #ffbd59;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        /* Buttons */
+        .btn {
+            background: #ffbd59;
+            color: #102a43;
+            padding: 13px 28px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: Hover */
+        .btn:hover {
+            background: white;
+            transform: scale(1.08);
+        }
+
+        /* Pseudo-class: Active */
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        /* About Section */
+        .section {
+            width: 100%;
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .section h2,
+        .contact h2 {
+            font-size: 28px;
+            color: #102a43;
+            margin-bottom: 25px;
+        }
+
+        /* Pseudo-element: After */
+        .section h2::after,
+        .contact h2::after {
+            content: "";
+            display: block;
+            width: 75px;
+            height: 4px;
+            background: #ffbd59;
+            margin: 12px auto;
+        }
+
+        .section p {
+            line-height: 1.7;
+        }
+
+        /* Course Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: nth-child */
+        .card:nth-child(2) {
+            border-top: 5px solid #ffbd59;
+        }
+
+        .card:nth-child(odd) {
+            background: #fff;
+        }
+
+        /* Pseudo-class: Hover */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: #247ba0;
+            margin-bottom: 15px;
+        }
+
+        /* Pseudo-element: Before */
+        .card h3::before {
+            content: "➤ ";
+            color: #ffbd59;
+        }
+
+        /* Contact Section - Full Width */
+        .contact {
+            background: #e4edf5;
+            width: 100%;
+            padding: 55px 5%;
+            text-align: center;
+        }
+
+        .contact form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact input {
+            width: 100%;
+            padding: 16px;
+            margin: 10px 0;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: Focus */
+        .contact input:focus {
+            outline: none;
+            border: 2px solid #247ba0;
+            background: white;
+        }
+
+        .contact button {
+            margin-top: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            width: 100%;
+        }
+
+        /* Pseudo-element: Before */
+        footer p::before {
+            content: "© ";
+            color: #ffbd59;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 40px 5%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <h2>CHITKARA UNIVERSITY</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Welcome to Chitkara University</h1>
+
+        <p>
+            Learn Today, Lead Tomorrow.
+            Build Your Future With Us.
+        </p>
+
+        <button class="btn"
+            onclick="alert('Welcome to Chitkara University!')">
+            Explore More
+        </button>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+
+        <h2>About Our University</h2>
+
+        <p>
+            Chitkara University provides quality education,
+            practical learning and opportunities for students
+            to develop their skills and achieve their goals.
+        </p>
+
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+
+        <h2>Our Courses</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>B.Tech CSE</h3>
+
+                <p>
+                    Learn programming, software development,
+                    computer science and modern technologies.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Explore machine learning, artificial
+                    intelligence and intelligent systems.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Data Science</h3>
+
+                <p>
+                    Develop skills in data analysis,
+                    statistics and data visualization.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Your message has been submitted!');">
+
+            <input
+                type="text"
+                placeholder="Enter Your Name"
+                required>
+
+            <input
+                type="email"
+                placeholder="Enter Your Email"
+                required>
+
+            <button class="btn" type="submit">
+                Submit
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            2026 Chitkara University | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
