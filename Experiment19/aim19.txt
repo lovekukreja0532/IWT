@@ -1,0 +1,1 @@
+Aim: Design a responsive webpage using Bootstrap components such as Navbar, Carousel, Accordion, Modal and Alerts.
